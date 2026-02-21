@@ -1,0 +1,6 @@
+2026-02-21 23:53:28,655 INFO The beginning of fuzzywuzzy
+2026-02-21 23:53:28,656 INFO The end of fuzzywuzzy. Time work = 0.001069784164428711
+2026-02-21 23:53:28,656 INFO The beginning of Levenshtein
+2026-02-21 23:53:28,657 INFO The end of Levenshtein. Time work = 0.0006160736083984375
+2026-02-21 23:53:28,657 INFO The beginning of levenstein
+2026-02-21 23:53:28,805 INFO The end of levenstein. Time work = 0.14750337600708008
